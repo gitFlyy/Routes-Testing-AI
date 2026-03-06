@@ -1,0 +1,44 @@
+1. Register User
+Click New HTTP Request
+Change method to POST
+URL: http://localhost:3000/register
+Click Body tab → select JSON
+Enter:
+
+{
+  "username": "john_doe",
+  "password": "password123"
+}
+
+Click Send
+Response: {"success":true,"message":"User registered successfully"}
+
+2. Login User
+Click New HTTP Request
+Method: POST
+URL: http://localhost:3000/login
+Body (JSON):
+
+{
+  "username": "john_doe",
+  "password": "password123"
+}
+
+Click Send
+Response: {"success":true,"message":"Login successful"}
+Important: Session cookie is now stored
+
+3. Access Dashboard (Protected)
+Click New HTTP Request
+Method: GET
+URL: http://localhost:3000/dashboard
+No body needed
+Click Send
+Response: {"success":true,"message":"Welcome john_doe"}
+
+4. Logout
+Click New HTTP Request
+Method: GET
+URL: http://localhost:3000/logout
+Click Send
+Response: {"success":true,"message":"Logout successful"}
